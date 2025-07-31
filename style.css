@@ -1,97 +1,135 @@
-html,
-body {
-  padding: 0;
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen,
-    Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
+@import url('https://v1.fontapi.ir/css/Yekan');
 
 * {
+  padding: 0;
+  margin: 0;
   box-sizing: border-box;
+  /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+  font-family: Yekan, sans-serif;
+  font-size: 15px;
 }
 
-main {
-  min-height: 100vh;
-  padding: 4rem 2rem;
-  flex: 1;
+body {
+  direction: rtl;
+  background-image: linear-gradient(to bottom left, #3498db, #2c3e50);
+  height: 100vh;
   display: flex;
-  flex-direction: column;
   justify-content: center;
   align-items: center;
 }
 
-.title {
-  margin: 0;
-  line-height: 1.15;
-  font-size: 4rem;
-}
-
-.title,
-.description {
+.container {
+  background-color: white;
+  width: 400px;
   text-align: center;
+  border-radius: 7px;
 }
 
-.description {
-  margin: 4rem 0;
-  line-height: 1.5;
-  font-size: 1.5rem;
+.container h2 {
+  margin: 10px;
+  font-size: 25px;
+
 }
 
-.code {
-  background: #fafafa;
-  border-radius: 5px;
-  padding: 0.75rem;
-  font-size: 1.1rem;
-  font-family: Menlo, Monaco, Lucida Console, Liberation Mono, DejaVu Sans Mono,
-    Bitstream Vera Sans Mono, Courier New, monospace;
-}
-
-.grid {
+.add {
+  margin-top: 15px;
   display: flex;
-  align-items: center;
   justify-content: center;
-  flex-wrap: wrap;
-  max-width: 800px;
+  align-content: center;
 }
 
-.card {
-  margin: 1rem;
-  padding: 1.5rem;
-  text-align: left;
-  color: inherit;
-  text-decoration: none;
-  border: 1px solid #eaeaea;
-  border-radius: 10px;
-  transition: color 0.15s ease, border-color 0.15s ease;
-  max-width: 300px;
+.add input {
+  padding: 5px;
+  width: 300px;
 }
 
-.card:hover,
-.card:focus,
-.card:active {
-  color: #0070f3;
-  border-color: #0070f3;
+.add button {
+  margin-right: 5px;
+  font-size: 15px;
+  font-weight: 800;
+  width: 35px;
+  background-color: #3498db;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  pointer-events: none;
+  opacity: 0.6;
 }
 
-.card h2 {
-  margin: 0 0 1rem 0;
-  font-size: 1.5rem;
+.add button.active {
+  opacity: 1;
+  pointer-events: auto;
 }
 
-.card p {
-  margin: 0;
-  font-size: 1.25rem;
-  line-height: 1.5;
+.add button:hover {
+  background-color: #2980b9;
 }
 
-@media (max-width: 600px) {
-  .grid {
-    width: 100%;
-    flex-direction: column;
-  }
+.container ul {
+  list-style-type: none;
+  margin: 10px 15px;
+  text-align: right;
+}
+
+.container ul li {
+  background-color: #c7ecee;
+  margin-bottom: 3px;
+  padding: 5px 10px 5px 3px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.container ul li:hover button {
+  display: block;
+}
+
+.container ul li p {
+  font-size: 15px;
+}
+
+.container ul li button {
+  font-size: 12px;
+  padding: 0px 4px;
+  border: none;
+  background-color: #EA2027;
+  color: #fff;
+  cursor: pointer;
+  display: none;
+}
+
+.container ul li button:hover {
+  background-color: #b5171d;
+}
+
+.container .footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 20px;
+  margin-bottom: 15px;
+}
+
+.container .footer p {
+  font-size: 12px;
+}
+
+.container .footer button {
+  font-size: 12px;
+  background-color: #3498db;
+  padding: 5px;
+  color: #fff;
+  cursor: pointer;
+  border: none;
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+.container .footer button.active{
+  pointer-events: auto;
+  opacity: 1;
+}
+
+.container .footer button:hover {
+  background-color: #2980b9;
 }
